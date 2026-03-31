@@ -1,0 +1,8 @@
+assets/
+model_train_results/
+outputs/
+wandb/
+weights/
+.config/
+__pycache__/
+yolo26n.pt
